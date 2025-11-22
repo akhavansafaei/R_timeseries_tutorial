@@ -1,0 +1,35 @@
+https://www.kaggle.com/code/milanzdravkovic/pharma-sales-data-analysis-and-forecasting/notebook
+
+datum
+
+M01AB
+Sales volume of anti-inflammatory and antirheumatic products, non-steroids, Acetic acid derivatives and related substances
+
+
+M01AE
+Sales volume of anti-inflammatory and antirheumatic products, non-steroids, Propionic acid derivatives
+
+
+N02BA
+Sales volume of other analgesics and antipyretics, Salicylic acid and derivatives
+
+
+N02BE
+Sales volume of other analgesics and antipyretics, Pyrazolones and Anilides
+
+
+N05B
+Sales volume of psycholeptics drugs, Anxiolytic drugs
+
+
+N05C
+Sales volume of psycholeptics drugs, Hypnotics and sedatives drugs
+
+
+R03
+Sales volume of drugs for obstructive airway diseases
+
+
+R06
+Sales volume of antihistamines for systemic use
+

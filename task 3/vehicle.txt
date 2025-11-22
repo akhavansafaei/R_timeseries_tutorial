@@ -1,0 +1,4 @@
+https://www.kaggle.com/datasets/ddosad/vehicle-accidents
+The data contains hourly vehicle counts of particular highway in the year of 1995 beginning from the month of August. The data is of around 70 days span.
+
+
